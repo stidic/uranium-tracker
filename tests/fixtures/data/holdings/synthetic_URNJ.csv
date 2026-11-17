@@ -1,0 +1,5 @@
+# SYNTHETIC TEST FIXTURE. Fictional companies. Not real holdings.
+as_of,name,ticker,weight,is_cash
+2025-06-30,XENON TEST CORPORATION,ZZX CN,20,False
+2025-06-30,Yarrow Test,ZZY,40,False
+2025-06-30,Willow Test Plc,ZZW,40,False

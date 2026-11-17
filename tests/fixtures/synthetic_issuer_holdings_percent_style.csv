@@ -1,0 +1,10 @@
+Synthetic Example Fund (fictional),,,,,
+Holdings as of 11/14/2025,,,,,
+,,,,,
+Security,Market Value,Symbol,SEDOL,Quantity,Weight
+Aldermoor Uranium Corp,"$4,000,000",ZZAU,ZZ00001,"100,000",40.00%
+"Brackwater Resources, Ltd.","$3,500,000",ZZBR,ZZ00002,"250,000",35.00%
+Calloway Ridge Mining Inc,"$2,400,000",ZZCR,ZZ00003,"80,000",24.00%
+Cash and Cash Equivalents,"$100,000",-,,,1.00%
+,,,,,
+Holdings are subject to change. This file is a synthetic test fixture.,,,,,

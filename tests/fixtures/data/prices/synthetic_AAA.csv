@@ -1,0 +1,6 @@
+# SYNTHETIC TEST FIXTURE. Not market data.
+date,close,adj_close
+2024-01-01,100,100
+2024-01-02,110,110
+2024-01-03,99,99
+2024-01-04,120,120

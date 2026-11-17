@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local market data and generated reports. The synthetic sample data under
+# examples/sample_data/ and tests/fixtures/ is tracked.
+/data/
+/report.html
+/reports/
+.DS_Store

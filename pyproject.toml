@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "uranium-tracker"
+version = "0.1.0"
+description = "Compare uranium and nuclear investment vehicles: returns, risk, ETF holdings overlap, and the Sprott Physical Uranium Trust premium/discount to NAV."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Stiles Dichter" }]
+requires-python = ">=3.11"
+keywords = ["uranium", "etf", "finance", "nav", "holdings"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+xlsx = ["openpyxl>=3.1"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+uranium-tracker = "uranium_tracker.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uranium_tracker"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4", "PTH", "RUF"]

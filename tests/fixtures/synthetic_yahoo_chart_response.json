@@ -1,0 +1,33 @@
+{
+  "chart": {
+    "result": [
+      {
+        "meta": {
+          "currency": "USD",
+          "symbol": "ZZTEST",
+          "exchangeTimezoneName": "America/New_York",
+          "gmtoffset": -18000,
+          "dataGranularity": "1d"
+        },
+        "timestamp": [1704205800, 1704292200, 1704378600, 1704465000],
+        "indicators": {
+          "quote": [
+            {
+              "open": [10.0, 10.5, null, 11.0],
+              "high": [10.6, 10.9, null, 11.4],
+              "low": [9.9, 10.2, null, 10.8],
+              "close": [10.5, 10.25, null, 11.0],
+              "volume": [1000, 1200, null, 900]
+            }
+          ],
+          "adjclose": [
+            {
+              "adjclose": [10.29, 10.045, null, 11.0]
+            }
+          ]
+        }
+      }
+    ],
+    "error": null
+  }
+}

@@ -1,0 +1,6 @@
+# SYNTHETIC TEST FIXTURE. Fictional companies. Not real holdings.
+as_of,name,ticker,weight,is_cash
+2025-06-30,Xenon Test Corp,ZZX,50,False
+2025-06-30,Yarrow Test Ltd,ZZY,30,False
+2025-06-30,Zephyr Test Inc,ZZZ,19,False
+2025-06-30,Cash,,1,True
